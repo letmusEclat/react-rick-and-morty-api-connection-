@@ -1,0 +1,39 @@
+/* Codigo Trabajo Clase */
+@font-face {
+  font-family: 'Get Schwifty';
+  src: url('/fonts/GetSchwifty-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+.main-tittle {
+  font-family: 'Get Schwifty', 'Trebuchet MS', sans-serif;
+  color: #a3ff4f;
+  letter-spacing: 1px;
+  text-shadow:
+    0 0 8px rgba(163, 255, 79, 0.7),
+    0 0 18px rgba(54, 252, 122, 0.35),
+    2px 2px 0 #0f1320;
+}
+
+.main-tittle-name {
+  margin-left: 10px;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.buttons-row {
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  border-radius: 50%;
+}
